@@ -49,7 +49,7 @@ export default function LoanEmiCalculator({
       <header className="mb-7 text-center">
         <h1
           id={titleId}
-          className="text-2xl font-semibold tracking-tight text-slate-900 sm:text-3xl"
+          className="text-2xl font-semibold uppercase tracking-tight text-slate-900 sm:text-3xl"
         >
           Loan EMI Calculator
         </h1>
