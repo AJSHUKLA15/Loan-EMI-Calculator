@@ -2,6 +2,10 @@
 
 A responsive loan calculator built with React and Tailwind CSS to calculate Equated Monthly Installments (EMI), total interest, and total repayment in real time.
 
+## Live Demo
+
+[View Live Application](https://loan-emi-calculator-gold.vercel.app/)
+
 ## Features
 
 - Real-time EMI calculation with zero-interest loan support
